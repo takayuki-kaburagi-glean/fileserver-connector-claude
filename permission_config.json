@@ -1,0 +1,30 @@
+{
+  "domain_suffix": "@company.com",
+  "user_email_map": {
+    "administrator": "admin@company.com",
+    "guest": "guest@company.com",
+    "john.doe": "john.doe@company.com",
+    "jane.smith": "jane.smith@company.com",
+    "DOMAIN\\john.doe": "john.doe@company.com",
+    "DOMAIN\\jane.smith": "jane.smith@company.com"
+  },
+  "group_email_map": {
+    "administrators": ["admin@company.com"],
+    "users": ["everyone@company.com"],
+    "everyone": ["everyone@company.com"],
+    "domain users": ["everyone@company.com"],
+    "finance": ["finance@company.com"],
+    "hr": ["hr@company.com"],
+    "engineering": ["engineering@company.com"],
+    "sales": ["sales@company.com"],
+    "DOMAIN\\Domain Users": ["everyone@company.com"],
+    "DOMAIN\\Finance Team": ["finance@company.com"],
+    "DOMAIN\\HR Team": ["hr@company.com"]
+  },
+  "fallback_permissions": {
+    "default_group": "everyone@company.com",
+    "enable_owner_access": true,
+    "enable_group_access": true,
+    "inherit_from_parent": true
+  }
+} 

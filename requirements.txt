@@ -1,0 +1,7 @@
+glean-api-client
+python-dotenv
+watchdog
+pathlib
+mimetypes
+chardet
+pywin32; platform_system=="Windows" 
